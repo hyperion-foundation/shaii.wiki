@@ -36,7 +36,7 @@ Installation Steps (Windows)
 -----
 
 1. All prerequisites MUST be done at first.
-2. Download the `.zip` file from [Releases](https://github.com/hyperion-foundation/shaii/releases/) page. If you want to choose the stable version (production ready), download the file that has `stable` tag. For the unstable version (non-production ready), download the file that has `canary` tag.
+2. Download the `.zip` file from [Releases](https://github.com/hyperion-foundation/shaii/releases/) page. If you want to choose the stable version (production ready), download the file that has `Latest` tag. For the unstable version (non-production ready), download the file that has `Pre-release` tag.
 3. After the file got downloaded, then you should extract the `.zip` file.
 4. After extracting the file, now, you should edit the `.env` file first (bot token & prefix), and after you edit it, you can do a test run by typing `node index.js` command on your console.
 5. To make the bot run 24/7, first, you can type `pm2 start index.js --name "Your Bot Name"` command on your console.
