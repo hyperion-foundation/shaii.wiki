@@ -10,19 +10,28 @@ Prerequisite (On any machine)
 -----
 - Runtime Environment (**Required**)
   - [Node.js](https://nodejs.org/en/) (`v16.9.0` or newer)
+  > We recommend to use the latest LTS (Long-term Support) version.
 - Multimedia Library (**Required**)
-  - [ffmpeg](https://ffmpeg.org/download.html) (We don't recommend using `ffmpeg-static`)
+  - [ffmpeg](https://ffmpeg.org/download.html)
+  > We don't recommend using `ffmpeg-static`, because `ffmpeg-static` is not stable.
 - Main Node.js Library (**Required**)
-  - [discord.js](https://discord.js.org) (`v14.6.0`) `npm install discord.js@14.6.0`
-  - [distube](https://distube.js.org) (`v4.0.4`) `npm install distube@4.0.4`
-  - [dotenv](https://www.npmjs.com/package/dotenv) `npm install dotenv`
-  - [@discordjs/voice](https://www.npmjs.com/package/@discordjs/voice) `npm install @discordjs/voice`
+  - [discord.js](https://discord.js.org) (`v14.11.0`) `npm install discord.js@14.11.0`
+  - [distube](https://distube.js.org) `npm install distube@latest`
+  - [dotenv](https://www.npmjs.com/package/dotenv) `npm install dotenv@latest`
+  - [@discordjs/voice](https://www.npmjs.com/package/@discordjs/voice) `npm install @discordjs/voice@latest`
 - Opus Encoding Library (**Required**)
-  - [@discordjs/opus](https://www.npmjs.com/package/@discordjs/opus) `npm install @discordjs/opus`
+  - [@discordjs/opus](https://www.npmjs.com/package/@discordjs/opus) `npm install @discordjs/opus@latest`
 - Encryption Packages (Only choose **ONE**)
-  - [libsodium-wrappers](https://www.npmjs.com/package/libsodium-wrappers) (Easy to install, but not good as **sodium**) `npm install libsodium-wrappers`
-  - [sodium](https://www.npmjs.com/package/sodium) (Hard to install, but it's better than **libsodium-wrappers**) `npm install sodium`
-- Dependencies
+  - [sodium](https://www.npmjs.com/package/sodium) `npm install sodium`
+  > Hard to install, but it's better than **libsodium-wrappers**
+  - [libsodium-wrappers](https://www.npmjs.com/package/libsodium-wrappers) `npm install libsodium-wrappers`
+  > Easy to install, but not good as **sodium**
+  - [sodium-native](https://www.npmjs.com/package/sodium-native) `npm install sodium-native@latest`
+  > Easy to install, but not good as **libsodium-wrappers**
+- Other Dependencies
+  - [@discordjs/rest](https://www.npmjs.com/package/@discordjs/rest) (Optional) `npm install @discordjs/rest`
+  > The `@discordjs/rest` dependency is for enabling the slash command feature. This dependency is optional to be installed, but if you want
+  to use the slash command feature, this dependency **MUST** be installed.
   - [@distube/yt-dlp](https://www.npmjs.com/package/@distube/yt-dlp) (**Required**) `npm install @distube/yt-dlp`
   - [@distube/spotify](https://www.npmjs.com/package/@distube/spotify) (Optional) `npm install @distube/spotify`
   - [@distube/soundcloud](https://www.npmjs.com/package/@distube/soundcloud) (Optional) `npm install @distube/soundcloud`
