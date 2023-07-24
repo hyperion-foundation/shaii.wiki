@@ -6,7 +6,7 @@ This tutorial is completely **optional**. You can to not follow this tutorial if
 
 Introduction
 ---
-This is a tutorial about how to deploy slash command feature. If you want this feature enabled, you must follow the prerequisites below:
+This is a tutorial about how to deploy slash command feature. If you want this feature enabled, you must follow the prerequisites below.
 
 Prerequisites
 ---
@@ -22,7 +22,7 @@ You must already have the bot `token`. If you think you didn't save the bot `tok
 2. Choose any bot that want to be used.
 3. Click the `OAuth2` button, and copy the `Client ID`.
 4. Open any text editor (e.g. Visual Studio Code, etc).
-5. Open the `.env.example` file on your text editor.
+5. Open the `.env.example` file from the shaii on your text editor.
 6. Replace the `CLIENT_ID` in the `.env.example` file with your bot `Client ID` you copy before.
 7. Before you save the file, you should rename the `.env.example` file to `.env`, and then you can save it.
 8. Open any CLI (Command Line Interface) (e.g. Command Prompt, Git Bash, etc).
